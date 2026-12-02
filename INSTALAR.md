@@ -28,11 +28,11 @@ Se os dois mostrarem um número de versão, pode seguir.
 ## 2. Baixar o projeto
 
 ```bash
-git clone <URL-DO-REPOSITORIO> olympics
+git clone https://github.com/lucasmbastoslb/padraomedalha.git olympics
 cd olympics
 ```
 
-Se o repositório for privado, o Git vai pedir login no GitHub na primeira vez. Use a conta que recebeu o convite.
+O repositório é público: não precisa de conta no GitHub para baixar.
 
 ---
 
