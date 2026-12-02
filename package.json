@@ -1,0 +1,15 @@
+{
+  "name": "olympics",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Padrões de artes dos Olímpicos (Medalha com e sem tarja)",
+  "type": "module",
+  "scripts": {
+    "local": "node scripts/servidor-local.cjs",
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {
+    "@vercel/blob": "^1.1.1"
+  }
+}
